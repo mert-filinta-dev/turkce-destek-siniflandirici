@@ -1,0 +1,91 @@
+text,label
+Yatırdığım USDT hesabıma hâlâ geçmedi,para_yatirma
+Banka havalesi yaptım ama bakiye görünmüyor,para_yatirma
+Yanlış ağdan yatırma yaptım BEP20 yerine ERC20 seçtim,para_yatirma
+Deposit işlemim 3 saattir onay bekliyor,para_yatirma
+Kartla yatırma yapmaya çalışıyorum hata veriyor,para_yatirma
+Yatırma adresim değişti mi eski adrese gönderdim,para_yatirma
+TXID burada ama coin hesaba düşmedi,para_yatirma
+Memo etiketi yazmayı unuttum yatırma kayboldu mu,para_yatirma
+Papara ile para yatırma seçeneği neden yok,para_yatirma
+Yatırdığım tutar eksik geldi komisyon mu kesildi,para_yatirma
+Bitcoin yatırdım kaç onay gerekiyor,para_yatirma
+Yatırma işlemi blokzincirde tamamlandı ama hesapta yok,para_yatirma
+Fiat yatırma limitim ne kadar,para_yatirma
+TRC20 ağıyla gönderdiğim USDT görünmüyor,para_yatirma
+Yatırma geçmişimde işlem gözükmüyor,para_yatirma
+Çekim talebim 5 saattir işlemde bekliyor,para_cekme
+Para çekme butonu aktif değil,para_cekme
+Çektiğim coin cüzdanıma ulaşmadı,para_cekme
+Çekim limitimi nasıl artırabilirim,para_cekme
+Çekim işlemi iptal edildi neden,para_cekme
+Bankaya TL çekmek istiyorum ne kadar sürer,para_cekme
+Çekim ücreti neden bu kadar yüksek,para_cekme
+Yanlış adrese çekim yaptım geri alabilir miyim,para_cekme
+Çekim yaparken güvenlik incelemesi diyor,para_cekme
+Withdrawal durumu tamamlandı ama param gelmedi,para_cekme
+Günlük çekim sınırına takıldım,para_cekme
+Çekimlerim 24 saat kilitlendi şifre değiştirdiğim için mi,para_cekme
+Hesabımdan para çekemiyorum hata kodu alıyorum,para_cekme
+Çekim için minimum tutar nedir,para_cekme
+Çekim talebim reddedildi sebebini öğrenebilir miyim,para_cekme
+Kimlik doğrulamam reddedildi,hesap_dogrulama
+KYC belgelerimi yükledim ne zaman onaylanır,hesap_dogrulama
+Selfie doğrulaması sürekli başarısız oluyor,hesap_dogrulama
+Pasaport yerine ehliyet kabul ediyor musunuz,hesap_dogrulama
+Adres belgesi olarak fatura yükleyebilir miyim,hesap_dogrulama
+Doğrulama seviyemi yükseltmek istiyorum,hesap_dogrulama
+Kimlik fotoğrafım bulanık dediniz tekrar yükledim,hesap_dogrulama
+Hesap doğrulaması 3 gündür inceleniyor,hesap_dogrulama
+Yüz tanıma adımında kamera açılmıyor,hesap_dogrulama
+İsmim kimlikte farklı yazıyor doğrulama geçmiyor,hesap_dogrulama
+Doğrulama için hangi belgeler gerekli,hesap_dogrulama
+18 yaşından küçükler hesap doğrulayabilir mi,hesap_dogrulama
+Yeni kimlik kartımla tekrar doğrulama yapmam gerekiyor mu,hesap_dogrulama
+Doğrulama e-postası gelmedi,hesap_dogrulama
+KYC formunda meslek bilgisini nasıl değiştiririm,hesap_dogrulama
+Hesabım hacklendi bakiyem sıfırlandı,guvenlik
+İzinsiz giriş bildirimi geldi ben değildim,guvenlik
+Telefonumu kaybettim 2FA kodlarına erişemiyorum,guvenlik
+Google Authenticator değiştirmek istiyorum,guvenlik
+Şifremi unuttum sıfırlama maili gelmiyor,guvenlik
+Hesabıma tanımadığım bir cihazdan giriş yapılmış,guvenlik
+Sahte bir siteden bana mail geldi dolandırıcılık mı,guvenlik
+Hesabımı dondurmak istiyorum acil,guvenlik
+API anahtarım çalındı sanırım,guvenlik
+SMS doğrulama kodu gelmiyor,guvenlik
+Biri benim adıma destek ekibi diye arıyor,guvenlik
+Anti phishing kodunu nasıl ayarlarım,guvenlik
+Hesabım güvenlik nedeniyle kilitlendi,guvenlik
+Cüzdanımdan yetkisiz çekim yapıldı,guvenlik
+E-posta adresimi değiştirmek istiyorum güvenli mi,guvenlik
+Spot işlem ücreti ne kadar,islem_ucret
+Vadeli işlemde fonlama ücreti neden kesildi,islem_ucret
+Pozisyonum likide oldu ama fiyat oraya gelmedi,islem_ucret
+Maker ve taker komisyonu arasındaki fark nedir,islem_ucret
+Limit emrim neden gerçekleşmedi,islem_ucret
+Kaldıraç oranını nasıl değiştiririm,islem_ucret
+Emir verirken yetersiz bakiye hatası alıyorum,islem_ucret
+Stop loss emrim çalışmadı,islem_ucret
+İndirimli komisyon için platform tokenı kullanabilir miyim,islem_ucret
+Market emri beklediğimden pahalı gerçekleşti,islem_ucret
+Futures hesabına nasıl transfer yaparım,islem_ucret
+Komisyon oranım VIP seviyesine göre değişiyor mu,islem_ucret
+İşlem geçmişimi Excel olarak indirebilir miyim,islem_ucret
+Marjin çağrısı ne demek,islem_ucret
+Emrim kısmen gerçekleşti kalanı ne olacak,islem_ucret
+P2P satıcı parayı aldığı halde coin göndermiyor,p2p
+P2P alıcı ödeme yaptım diyor ama hesabıma gelmedi,p2p
+P2P ilanı nasıl oluştururum,p2p
+P2P işleminde itiraz açtım ne kadar sürer,p2p
+P2P satıcı farklı isimden ödeme yaptı,p2p
+P2P siparişim süresi doldu param ne oldu,p2p
+P2P tüccarı olmak için şartlar nelerdir,p2p
+P2P işleminde ödeme yöntemi olarak hangi bankalar var,p2p
+P2P karşı taraf mesajlara cevap vermiyor,p2p
+P2P işlemini yanlışlıkla iptal ettim,p2p
+P2P ilanımda fiyatı nasıl güncellerim,p2p
+P2P alım yaparken sipariş tutarı sınırı var mı,p2p
+P2P satışta alıcı dekont göndermedi,p2p
+P2P hesabım askıya alındı neden,p2p
+P2P işleminde coin emanette bekliyor,p2p
