@@ -2,8 +2,6 @@
 
 A dependency-free Python tool that sorts Turkish customer-support messages from a crypto exchange into categories and flags how urgent each one is.
 
-> **Disclosure:**  I chose the problem from my own experience in crypto-exchange customer support, reviewed the code, and use it as a learning project for text classification.
-
 ## Why
 In my year of Turkish/English support for a crypto exchange, the first minutes of every ticket went into the same two questions: *what is this about* and *how urgent is it*. This project automates that first triage step for Turkish text.
 
